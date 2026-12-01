@@ -8,26 +8,26 @@
 <meta name="theme-color" content="#07111f">
 <meta property="og:title" content="rtexjp — illustrated 9:16 reels">
 <meta property="og:description" content="From roteiro.json to a finished vertical reel, all local and free.">
-<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-/capa/capa.png">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-rtexjp/arckhe-/capa/capa.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🎬%3C/text%3E%3C/svg%3E">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-rtexjp/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-rtexjp/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-rtexjp/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
-  /* rtexjp navy palette (ARCKHÉ-design DECISOES.md, D19); yellow #FACC15 = only warm color. Structure = ARCKHÉ standard. */
+  /* rtexjp navy palette (ARCKHÉ-design DECISOES.md, D19); yellow #6C67BD = only warm color. Structure = ARCKHÉ standard. */
   :root{
     --bg:#07111f; --bg2:#0b1a30; --card:#0f213b; --line:#1f3352;
     --txt:#e6edf7; --mut:#9fb0c8; --amb:#93c5fd; --amb2:#7aa7e0; --amb-ink:#07111f; --amb-rgb:147,197,253;
-    --hot:#FACC15; --sky:#38bdf8; --pro:#cbd5e1; --navbg:rgba(7,17,31,.8);
+    --hot:#6C67BD; --sky:#697B93; --pro:#cbd5e1; --navbg:rgba(7,17,31,.8);
     color-scheme:dark;
   }
   body.light{
     --bg:#f5f8fc; --bg2:#eaf0f8; --card:#ffffff; --line:#d9e2ee;
     --txt:#0f1d33; --mut:#4f6078; --amb:#1e3a8a; --amb2:#2563eb; --amb-ink:#ffffff; --amb-rgb:30,58,138;
-    --hot:#854d0e; --sky:#0369a1; --pro:#854d0e; --navbg:rgba(245,248,252,.85);
+    --hot:#6C67BD; --sky:#697B93; --pro:#6C67BD; --navbg:rgba(245,248,252,.85);
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -141,7 +141,7 @@
     <a class="sec" href="#exemplos">Examples</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/rtexjp" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-rtexjp" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -263,7 +263,7 @@
 <span class="k">export</span> CS_WHISPER_PY=<span class="s">/caminho/do/env/bin/python3</span>       <span class="c"># Whisper</span>
 </pre></div>
     <div class="card"><h3>Image: flux2-klein</h3><p>The <a href="https://github.com/linnoff88-dev/ARCKHÉimg" target="_blank" rel="noopener">linnoff88-dev/ARCKHÉimg</a> server with the flux2-klein model (default <code>http://localhost:8000/generate</code>, or the address in <code>RTEXJP_IMG_URL</code>), plus the avatar reference photo (<code>RTEXJP_AVATAR_REF</code>). Needed only for optional steps 4 and 5 (poses and scene illustrations); Nei’s poses and the illustration library are already included.</p></div>
-    <div class="card"><h3>Node, ffmpeg, Python</h3><p>Node 18 or newer, ffmpeg (includes ffprobe), and Python 3 with Pillow and numpy.</p><pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/rtexjp</span>
+    <div class="card"><h3>Node, ffmpeg, Python</h3><p>Node 18 or newer, ffmpeg (includes ffprobe), and Python 3 with Pillow and numpy.</p><pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-rtexjp</span>
 <span class="k">cd</span> rtexjp
 <span class="k">npm i</span>
 <span class="k">npx playwright install</span> chromium
@@ -499,7 +499,7 @@
   <div class="wrap">
     <div class="pill">Python</div><div class="pill">Playwright</div><div class="pill">ffmpeg</div><div class="pill">ARCKHÉvox chatterbox</div><div class="pill">Whisper large-v3</div><div class="pill">flux2-klein</div>
     <p style="margin-top:18px">rtexjp · 9:16 illustrated reel engine ·
-      <a href="https://github.com/linnoff88-dev/rtexjp">linnoff88-dev/rtexjp</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-rtexjp">linnoff88-dev/rtexjp</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>

@@ -1,6 +1,6 @@
 # rtexjp — motor de reels ilustrados 9:16
 
-[![rtexjp](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-/guia/)
+[![rtexjp](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-rtexjp/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,7 +12,7 @@ Viene configurado con la voz y el avatar de Nei. Para usar los tuyos, apunta las
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/** · 1.er video (paleta antigua, morada): https://www.youtube.com/watch?v=AZEZK1YgF98
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-rtexjp/guia/** · 1.er video (paleta antigua, morada): https://www.youtube.com/watch?v=AZEZK1YgF98
 
 **v1.2.0** · motor local y gratuito que transforma un `roteiro.json` en un reel vertical 1080×1920 con el **estándar rtexjp**: un reel ilustrado en azul marino (con cambios a papel azul hielo), avatar ilustrado de Nei **grande** (≈ 43 % de la altura, en 11 poses vinculadas a la emoción del habla, sin sincronización labial), un **dibujo protagonista** por escena, **captura real** como prueba, titular Sora centrado, subtítulos karaoke, mascota robot y una única CTA de **opinión** (una pregunta con postura, respondida con una palabra: "comenta DONO o REFÉM").
 

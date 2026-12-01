@@ -1,6 +1,6 @@
 # rtexjp — 9:16 illustrated reels engine
 
-[![rtexjp](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-/guia/)
+[![rtexjp](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-rtexjp/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,7 +12,7 @@ It comes configured with Nei’s voice and avatar. To use your own, point the en
 
 ## 📖 User guide
 
-Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/arckhe-/guia/** · 1st video (old, purple palette): https://www.youtube.com/watch?v=AZEZK1YgF98
+Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/arckhe-rtexjp/guia/** · 1st video (old, purple palette): https://www.youtube.com/watch?v=AZEZK1YgF98
 
 **v1.2.0** · free, local engine that turns a `roteiro.json` into a vertical 1080×1920 reel in the **rtexjp style**: an illustrated reel in navy blue (with changes to ice blue paper), a **large** illustrated avatar of Nei (≈ 43% of the height, in 11 poses tied to the emotion of the speech, without lip-sync), one **hero illustration** per scene, a **real screenshot** as proof, centered Sora headline, karaoke captions, robot mascot, and a single **opinion** CTA (a question with a side to take, answered with one word: “comment DONO or REFÉM”).
 
