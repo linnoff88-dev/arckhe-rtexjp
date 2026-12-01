@@ -62,7 +62,7 @@ def objetos_disponiveis():
 
 
 def _checar_visual(r, pasta, erros, avisos):
-    """visual v1.2 (versao rtexjp/3): pose por bloco/batida, objeto da biblioteca, print existente, manchete curta."""
+    """visual v1.2 (versao arckhe-rtexjp/3): pose por bloco/batida, objeto da biblioteca, print existente, manchete curta."""
     poses, objs = set(poses_disponiveis()), set(objetos_disponiveis())
     for b in r["blocos"]:
         bts = b.get("cena", {}).get("params", {}).get("beats", [])

@@ -15,7 +15,7 @@ O executor anexa roteiro, medições disponíveis e os bytes da folha de quadros
 
 Imagens geradas continuam na assinatura Codex; este arquivo troca o revisor, nêo o gerador.
 
-Validaçêo em 15/11/2026: seis contratos locais e teste existente da produçêo passaram; revisêo real pela assinatura Codex devolveu parecer aprovado em folha de ediçêo existente, sem publicar. Evidência local em `~/projetos/output/crons-multiprovedor-2026-11-15/rtexjp/resultado.json`.
+Validaçêo em 15/11/2026: seis contratos locais e teste existente da produçêo passaram; revisêo real pela assinatura Codex devolveu parecer aprovado em folha de ediçêo existente, sem publicar. Evidência local em `~/projetos/output/crons-multiprovedor-2026-11-15/arckhe-rtexjp/resultado.json`.
 
 
 ## Trava de cota (17/11/2026)

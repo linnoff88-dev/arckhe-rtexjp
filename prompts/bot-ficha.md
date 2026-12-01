@@ -15,7 +15,7 @@ Referência do fluxo: {{ref}}
 
 Você está em `~/projetos/rtexjp`. Leia, nesta ordem: `CLAUDE.md`, `README.md` (seções "O formato" e "O processo"),
 `edicoes/2026-10-28-paga-200/roteiro.json` e `edicoes/2026-10-28-china-fecha/roteiro.json` (os dois exemplos do
-formato atual, `versao: rtexjp/3`), o índice dos desenhos `motor/assets/objetos/indice.json` e `FALHAS.md`.
+formato atual, `versao: arckhe-rtexjp/3`), o índice dos desenhos `motor/assets/objetos/indice.json` e `FALHAS.md`.
 
 ## NêO MEXA NA MÁQUINA
 
@@ -32,7 +32,7 @@ formato atual, `versao: rtexjp/3`), o índice dos desenhos `motor/assets/objetos
    Confira cada número na fonte, no dia, e anote em `fontes[]` com a data. Nunca invente número; "grátis" só se a
    página disser. **Um tema por vídeo**: vários temas → faça o mais forte e proponha os outros no resumo.
 2. Crie `edicoes/<aaaa-mm-dd>-<slug>/` (slug curto; se existir, outro slug) e escreva o `roteiro.json` no formato
-   dos exemplos (`versao: rtexjp/3`): `id` = nome da pasta, `tema`, `titulo`, `gancho` (`contrario` | `perda` |
+   dos exemplos (`versao: arckhe-rtexjp/3`): `id` = nome da pasta, `tema`, `titulo`, `gancho` (`contrario` | `perda` |
    `estatistica` | `historia`, manchete ≤ ~6 palavras em caixa alta com 1 palavra amarela), `isca` de opiniêo
    (pergunta com lado, `opcoes` de 1 palavra, `lado` dito antes, nada de promessa de entrega), `fontes`, `blocos`
    (fala por extenso; `fala_tts` quando a pronúncia pedir; `pose` e desenho-herói por batida) e `publicar`.

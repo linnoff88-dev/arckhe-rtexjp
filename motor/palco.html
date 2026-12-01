@@ -52,7 +52,7 @@ html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--
 .term .cmd { font: 700 36px Mono; color: #e6edf7; white-space: nowrap; padding: 0 30px; height: 84px; line-height: 84px; }
 .term .cmd .p { color: var(--aco); }
 
-/* ---------- visual v1.2 (rtexjp/3): Sora centrada, herói ilustrado, avatar grande, tema claro/escuro, grêo */
+/* ---------- visual v1.2 (arckhe-rtexjp/3): Sora centrada, herói ilustrado, avatar grande, tema claro/escuro, grêo */
 @font-face { font-family: Sora; src: url(fontes/Sora.ttf); font-weight: 100 800; }
 #palco.v2 { --fg: #f4f7fc; --fg2: #c9d8ee; --dest: #93c5fd; --rotc: #93c5fd; --fundo: #07111f; --card: #0b1a30; }
 #palco.v2[data-tema="claro"] { --fg: #0b1a30; --fg2: #1e3a8a; --dest: #ffffff; --rotc: #1e3a8a; --fundo: #e8eef7; --card: #ffffff; background: #e8eef7; }
@@ -85,7 +85,36 @@ html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--
 .v2 .nav2 i { font: 700 32px Mono; letter-spacing: 4px; color: var(--rotc); font-style: normal; margin-left: 10px; }
 .v2 .nav2 b { font: 700 30px Mono; padding: 6px 18px; border-radius: 10px; border: 2px solid rgba(122,167,224,.5); color: var(--rotc); }
 .v2 .nav2 b.on { background: #2563eb; color: #fff; border-color: #2563eb; }
+
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+
 </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
 <body>
 <div id="palco"></div>
@@ -505,7 +534,7 @@ function legenda(b, t) {
   }).join(' ')}</div>`;
 }
 
-// ====================================================================== visual v1.2 (rtexjp/3)
+// ====================================================================== visual v1.2 (arckhe-rtexjp/3)
 // Casca única: fundo (marinho ou papel azul-gelo) com holofote e grêo · rótulo · manchete Sora centrada · herói (objeto
 // ilustrado, print real, índice, opções) entre a manchete e o avatar · avatar grande embaixo, centralizado · legenda karaokê.
 const L = { rot: 196, man: 250, heroiT: 566, heroiB: 955, heroiW: 980, avH: 820, avBase: 1920, leg: 985 };

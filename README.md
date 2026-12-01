@@ -1,8 +1,8 @@
 ï»¿# rtexjp ê¢â¬â motor de reels ilustrados 9:16
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -36,11 +36,11 @@ Esqueleto fixo, conferido pelo validador (`checar`) e pelo QA (`qa`):
 8. **MêÂ¡xima em antêÂ­tese**, depois de **0,8 s de silêÂªncio real** (voz e cama param).
 9. **CTA de opiniêÂ£o**: pergunta forte, emocional e com lado, ligada êÂ  tese; o Nei diz o lado dele antes ("eu quero ser dono do meu") e pede a resposta em uma palavra ("comenta DONO ou REFêâ°M"). O cartêÂ£o mostra a pergunta + as opêÂ§êÂµes, a caixa de comentêÂ¡rio digita uma opêÂ§êÂ£o ê¢â â Publicar ê¢â â confirmaêÂ§êÂ£o, segurado ~10 s, sem despedida. **Proibido prometer entrega** ("te mando", "eu envio", "comenta X queê¢â¬Â¦"): o Nei nêÂ£o responde comentêÂ¡rios. Link e fonte ficam parados no comentêÂ¡rio fixado/descriêÂ§êÂ£o (bloco `publicar` do roteiro), nunca como recompensa por comentar.
 
-Visual (v1.2, ediêÂ§êÂµes com `"versao": "rtexjp/3"`): cada quadro tem a mesma casca, de cima para baixo ê¢â¬â rêÂ³tulo em mono (ê¢â°Â¥ 30 px) êÂ· **manchete em Sora ExtraBold, centrada, 2ê¢â¬â3 linhas, ê¢â°Â¥ 96 px**, branco `#f4f7fc` com uma palavra em azul-aêÂ§o claro `#93c5fd` (amarela `#FACC15` sêÂ³ no quadro 0) êÂ· **desenho-herêÂ³i** (objeto ilustrado no mesmo estilo flat do avatar, da biblioteca `motor/assets/objetos/`, ou o **print real** da pêÂ¡gina da fonte com a linha `fonte:` embaixo) êÂ· **legenda karaokêÂª** (Montserrat ExtraBold 74 px com contorno preto, a palavra dita em azul-aêÂ§o) numa faixa prêÂ³pria êÂ· **avatar grande**, embaixo e centralizado (820 px, ê¢â°Ë 43 % da altura), na pose do bloco ou da batida. O fundo tem holofote e grêÂ£o leve e alterna entre marinho `#07111f` e papel azul-gelo `#e8eef7` (`cena.tema: "claro"`, letras marinho, destaque em faixa `#1e3a8a`). No silêÂªncio antes da mêÂ¡xima o êÂºltimo quadro fica congelado com o avatar pensativo: nunca tela vazia. Amarelo sêÂ³ na palavra quente do quadro 0 e na pergunta/opêÂ§êÂµes da isca (letra `#1a1206` no preenchimento); verde/vermelho sêÂ³ certo/errado. Zonas seguras do Reels: rosto, texto e objetos acima de 80 % da altura (abaixo dali sêÂ³ o tronco do avatar).
+Visual (v1.2, ediêÂ§êÂµes com `"versao": "arckhe-rtexjp/3"`): cada quadro tem a mesma casca, de cima para baixo ê¢â¬â rêÂ³tulo em mono (ê¢â°Â¥ 30 px) êÂ· **manchete em Sora ExtraBold, centrada, 2ê¢â¬â3 linhas, ê¢â°Â¥ 96 px**, branco `#f4f7fc` com uma palavra em azul-aêÂ§o claro `#93c5fd` (amarela `#FACC15` sêÂ³ no quadro 0) êÂ· **desenho-herêÂ³i** (objeto ilustrado no mesmo estilo flat do avatar, da biblioteca `motor/assets/objetos/`, ou o **print real** da pêÂ¡gina da fonte com a linha `fonte:` embaixo) êÂ· **legenda karaokêÂª** (Montserrat ExtraBold 74 px com contorno preto, a palavra dita em azul-aêÂ§o) numa faixa prêÂ³pria êÂ· **avatar grande**, embaixo e centralizado (820 px, ê¢â°Ë 43 % da altura), na pose do bloco ou da batida. O fundo tem holofote e grêÂ£o leve e alterna entre marinho `#07111f` e papel azul-gelo `#e8eef7` (`cena.tema: "claro"`, letras marinho, destaque em faixa `#1e3a8a`). No silêÂªncio antes da mêÂ¡xima o êÂºltimo quadro fica congelado com o avatar pensativo: nunca tela vazia. Amarelo sêÂ³ na palavra quente do quadro 0 e na pergunta/opêÂ§êÂµes da isca (letra `#1a1206` no preenchimento); verde/vermelho sêÂ³ certo/errado. Zonas seguras do Reels: rosto, texto e objetos acima de 80 % da altura (abaixo dali sêÂ³ o tronco do avatar).
 
-**PortêÂ£o de beleza** (`medir.py`, sêÂ³ em `rtexjp/3`): o palco mede no prêÂ³prio DOM, em 2 amostras por bloco, a manchete (ê¢â°Â¥ 96 px), todo texto (ê¢â°Â¥ 30 px), a êÂ¡rea ocupada no quadro êÂºtil (ê¢â°Â¥ 55 %), o contraste do texto (WCAG ê¢â°Â¥ 4,5:1) e a altura do avatar (ê¢â°Â¥ 38 %).
+**PortêÂ£o de beleza** (`medir.py`, sêÂ³ em `arckhe-rtexjp/3`): o palco mede no prêÂ³prio DOM, em 2 amostras por bloco, a manchete (ê¢â°Â¥ 96 px), todo texto (ê¢â°Â¥ 30 px), a êÂ¡rea ocupada no quadro êÂºtil (ê¢â°Â¥ 55 %), o contraste do texto (WCAG ê¢â°Â¥ 4,5:1) e a altura do avatar (ê¢â°Â¥ 38 %).
 
-EdiêÂ§êÂµes antigas (`rtexjp/2`) continuam com o visual da v1.1 (Anton êÂ  esquerda, avatar pequeno no canto).
+EdiêÂ§êÂµes antigas (`arckhe-rtexjp/2`) continuam com o visual da v1.1 (Anton êÂ  esquerda, avatar pequeno no canto).
 
 êÂudio: voz do Nei (ARCKHÉvox chatterbox, 0,6/0,6, `atempo` ê¢â°Â¤ 1,15, pausas internas encurtadas), 160ê¢â¬â190 palavras/min, cama musical baixa com sidechain, master ê¢Ëâ14 LUFS.
 
@@ -138,6 +138,6 @@ Teste da produêÂ§êÂ£o sem render nem Telegram: `python3 producao/teste
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

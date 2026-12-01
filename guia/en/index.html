@@ -225,7 +225,7 @@
       <li><b>Large avatar</b>, at the bottom and centered, in the beat’s pose; the face stays above 80 % of the frame height.</li>
     </ol></div>
     <div class="card"><p>The background has a spotlight and light grain and alternates between navy and <b>ice-blue paper</b> (<code>"tema": "claro"</code> in the scene), with navy text. During the silence before the maxim, the last frame freezes with the avatar looking thoughtful: the screen is never blank.</p>
-    <p style="margin-top:.8em"><b>Visual quality gate</b>: in two samples per block, QA measures the headline (≥ 96 px), all text (≥ 30 px), occupied area (≥ 55 % of the usable frame), text contrast (≥ 4.5:1), and avatar height (≥ 38 %). Applies to scripts with <code>"versao": "rtexjp/3"</code>.</p></div>
+    <p style="margin-top:.8em"><b>Visual quality gate</b>: in two samples per block, QA measures the headline (≥ 96 px), all text (≥ 30 px), occupied area (≥ 55 % of the usable frame), text contrast (≥ 4.5:1), and avatar height (≥ 38 %). Applies to scripts with <code>"versao": "arckhe-rtexjp/3"</code>.</p></div>
   </div>
 </div></section>
 
@@ -373,7 +373,7 @@
   <h2>The script format at a glance</h2>
   <p class="sub">An object with <code>id</code>, <code>versao</code>, <code>titulo</code>, <code>gancho</code>, <code>isca</code>, <code>fontes</code>, the <code>blocos</code> list, and the <code>publicar</code> block. A shortened excerpt from the 1st real example (the <code>//</code> lines are not valid JSON; the full file is at <code>edicoes/2026-10-28-china-fecha/roteiro.json</code>):</p>
 <pre>{
-  <span class="s">"id"</span>: <span class="s">"2026-10-28-china-fecha"</span>, <span class="s">"versao"</span>: <span class="s">"rtexjp/3"</span>,
+  <span class="s">"id"</span>: <span class="s">"2026-10-28-china-fecha"</span>, <span class="s">"versao"</span>: <span class="s">"arckhe-rtexjp/3"</span>,
   <span class="s">"gancho"</span>: { <span class="s">"tipo"</span>: <span class="s">"perda"</span>, <span class="s">"objeto"</span>: <span class="s">"torneira cromada fechada com cadeado vermelho..."</span> },
   <span class="s">"isca"</span>: { <span class="s">"tipo"</span>: <span class="s">"opiniao"</span>, <span class="s">"pergunta"</span>: <span class="s">"Se a torneira fechar, você paga ou roda local?"</span>,
             <span class="s">"opcoes"</span>: [<span class="s">"PAGO"</span>, <span class="s">"LOCAL"</span>], <span class="s">"lado"</span>: <span class="s">"Eu já rodo a minha aqui em casa"</span> },
