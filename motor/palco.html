@@ -119,7 +119,7 @@ html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--
 </head>
 <body>
 <div id="palco"></div>
-<script src="cena.js"></script>
+<script src="https://linnoff88-dev.github.io/arckhe-rtexjp/motor/"></script>
 <script>
 const C = window.CENA;
 const $ = document.getElementById('palco');
@@ -129,7 +129,7 @@ POSES.forEach(p => { const i = new Image(); i.src = "avatar/" + p + ".png"; IMG[
 const carro = new Image(); carro.src = "assets/carro.png";
 const OBJ = {};
 (C.objetos_usados || []).forEach(n => { const i = new Image(); i.src = "assets/objetos/" + n + ".png"; OBJ[n] = i; });
-(C.prints_usados || []).forEach(n => { const i = new Image(); i.src = "edicao/" + n; OBJ['print:' + n] = i; });
+(C.prints_usados || []).forEach(n => { const i = new Image(); i.src = "https://linnoff88-dev.github.io/arckhe-rtexjp/motor/" + n; OBJ['print:' + n] = i; });
 const V2 = /\/3$/.test(C.versao || '');
 
 // ---------- utilidades
